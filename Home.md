@@ -21,7 +21,7 @@ starts pool execution clock ****************************************************
 start_pool = time.time()
 
 
-# the loop runs for 50 million times
+the loop runs for 50 million times
 def thread_pool():
     for _ in range(50000000):  # _ is a throw away variable here as I'm going to use it anywhere in the loop
         beta = 0
