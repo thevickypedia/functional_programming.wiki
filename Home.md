@@ -7,7 +7,8 @@ Spins up multiple threads and using these threads to perform tasks in a concurre
 Runs a function code as different process. So if a multiprocess is set to run for 5 times, there will be 5 PIDs running where in general a code runs with a single PID.<br>
 <br>
 ### Multithreading: <br>
-Runs a function code as a single process but creates multiple threads within that process id. So if a multithread is set to run for 5 times, there will still be one PID running but creates multiple threads within.
+Runs a function code as a single process but creates multiple threads within that process id. So if a multithread is set to run for 5 times, there will still be one PID running but creates multiple threads within.<br>
+From stackoverflow: If max_workers is None or not given, it will default to the number of processors on the machine, multiplied by 5, assuming that ThreadPoolExecutor is often used to overlap I/O instead of CPU work and the number of workers should be higher than the number of workers for ProcessPoolExecutor.
 <br>
 <br>
 <br>from concurrent.futures import ThreadPoolExecutor<br>
